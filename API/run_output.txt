@@ -1,0 +1,5 @@
+Status code : 200
+Username    : hunarsindhu20
+Public repos: 8
+Followers   : 0
+Saved full response to api_response.json
