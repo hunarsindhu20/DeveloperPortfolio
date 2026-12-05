@@ -1,0 +1,49 @@
+total 17968
+drwxr-xr-x 1 hunar 197612        0 Dec  5 16:40 ./
+drwxr-xr-x 1 hunar 197612        0 Sep 25 14:25 ../
+-rw-r--r-- 1 hunar 197612    13857 Dec  5 16:40 .bash_history
+drwxr-xr-x 1 hunar 197612        0 Nov  5 12:16 .copilot/
+-rw-r--r-- 1 hunar 197612       53 Nov 18 13:56 .git-for-windows-updater
+-rw-r--r-- 1 hunar 197612       90 Nov 22 18:06 .gitconfig
+-rw-r--r-- 1 hunar 197612       26 Nov 22 19:43 .lesshst
+drwxr-xr-x 1 hunar 197612        0 Sep 18 14:37 .ssh/
+drwxr-xr-x 1 hunar 197612        0 Nov 10 12:30 .vscode/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 21:17 .vscode-shared/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:06 AppData/
+lrwxrwxrwx 1 hunar 197612       30 Sep  7 18:06 Application Data -> /c/Users/hunar/AppData/Roaming/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:09 Contacts/
+lrwxrwxrwx 1 hunar 197612       58 Sep  7 18:06 Cookies -> /c/Users/hunar/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 hunar 197612        0 Oct  3 22:02 CrossDevice/
+drwxr-xr-x 1 hunar 197612        0 Dec  3 15:05 Desktop/
+drwxr-xr-x 1 hunar 197612        0 Dec  4 10:50 DeveloperPortfolio/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:21 Documents/
+drwxr-xr-x 1 hunar 197612        0 Dec  3 15:15 Downloads/
+drwxr-xr-x 1 hunar 197612        0 Nov 21 13:47 Dropbox/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:09 Favorites/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:09 Links/
+lrwxrwxrwx 1 hunar 197612       28 Sep  7 18:06 Local Settings -> /c/Users/hunar/AppData/Local/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:09 Music/
+lrwxrwxrwx 1 hunar 197612       24 Sep  7 18:06 My Documents -> /c/Users/hunar/Documents/
+-rw-r--r-- 1 hunar 197612 13107200 Nov 25 14:54 NTUSER.DAT
+-rw-r--r-- 1 hunar 197612    73728 Oct 18 09:05 NTUSER.DAT{bebf2922-d927-11f0-8605-dea721ca762c}.TM.blf
+-rw-r--r-- 1 hunar 197612     4096 Nov 25 14:54 NTUSER.DAT{bebf2922-d927-11f0-8605-dea721ca762c}.TM.blf.cnpf
+-rw-r--r-- 1 hunar 197612   561152 Oct 18 09:05 NTUSER.DAT{bebf2922-d927-11f0-8605-dea721ca762c}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 hunar 197612     4096 Nov 25 14:54 NTUSER.DAT{bebf2922-d927-11f0-8605-dea721ca762c}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 hunar 197612   561152 Oct 18 09:05 NTUSER.DAT{bebf2922-d927-11f0-8605-dea721ca762c}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 hunar 197612     4096 Nov 25 14:54 NTUSER.DAT{bebf2922-d927-11f0-8605-dea721ca762c}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 hunar 197612       66 Sep  7 18:06 NetHood -> /c/Users/hunar/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 hunar 197612        0 Dec  4 00:37 OneDrive/
+lrwxrwxrwx 1 hunar 197612       66 Sep  7 18:06 PrintHood -> /c/Users/hunar/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 hunar 197612       55 Sep  7 18:06 Recent -> /c/Users/hunar/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 18:09 Saved Games/
+drwxr-xr-x 1 hunar 197612        0 Sep  7 20:47 Searches/
+lrwxrwxrwx 1 hunar 197612       55 Sep  7 18:06 SendTo -> /c/Users/hunar/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 hunar 197612       59 Sep  7 18:06 Start Menu -> /c/Users/hunar/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 hunar 197612       58 Sep  7 18:06 Templates -> /c/Users/hunar/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 hunar 197612        0 Sep 10 10:04 Videos/
+drwxr-xr-x 1 hunar 197612        0 Nov 22 19:21 bin/
+drwxr-xr-x 1 hunar 197612        0 Dec  5 16:40 cse103_lab/
+drwxr-xr-x 1 hunar 197612        0 Dec  2 12:59 developer-portfolio/
+-rw-r--r-- 1 hunar 197612   712704 Sep  7 18:06 ntuser.dat.LOG1
+-rw-r--r-- 1 hunar 197612  3276800 Sep  7 18:06 ntuser.dat.LOG2
+-rw-r--r-- 1 hunar 197612       20 Sep  7 18:06 ntuser.ini

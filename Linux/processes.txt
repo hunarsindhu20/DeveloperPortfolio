@@ -1,0 +1,5 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1214       1    1214       8996  ?         197612 16:40:15 /usr/bin/mintty
+     1289    1215    1288       4704  pty0      197612 16:41:38 /usr/bin/head
+     1288    1215    1288       6580  pty0      197612 16:41:38 /usr/bin/ps
+     1215    1214    1215      17100  pty0      197612 16:40:15 /usr/bin/bash
